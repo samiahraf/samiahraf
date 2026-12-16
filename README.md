@@ -17,7 +17,7 @@
 
 ## 👤 About
 
-I'm Sami Ahraf Nirob, a 17-year-old school student from Bangladesh. I specialise in Python and build web apps with TypeScript and Next.js. Outside code, I create content, host a podcast, and previously ran [FriendBuy BD](https://www.facebook.com/friendbuybd). I'm preparing for the Biology Olympiad, and after HSC I want to study Engineering in Italy.
+I'm Sami Ahraf Nirob, a 17-year-old school student from Bangladesh. I specialise in Python and build web apps with TypeScript and Next.js. Outside code, I create content, host a podcast, and previously ran [FriendBuy BD](https://www.facebook.com/friendbuybd).
 
 - 📍 Bangladesh
 - 🎙️ Podcast: [sites.libsyn.com/624080](https://sites.libsyn.com/624080)
