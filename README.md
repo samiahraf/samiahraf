@@ -1,9 +1,47 @@
-# Hi, I'm Sami Ahraf Nirob
+# Hi, I'm Sami Ahraf Nirob 👋
 
-I'm 17, a student in Bangladesh in Class 10, and I like building small tools that help me study. I work mostly in Python.
+**Student · Programmer · Content Creator · Entrepreneur**
 
-Right now I'm building [Study Dost AI](https://github.com/samiahraf/study-dost-ai) — a study buddy that explains STEM concepts in three different ways, because one explanation never worked for me. It's live at [samiahrafnirob.com/study-dost](https://samiahrafnirob.com/study-dost/).
+17 years old, a student from Bangladesh. I build tools that help me study, create content, and run small businesses on the side.
 
-I'm aiming to study Engineering in Italy after HSC, so a lot of what I build is practice for that: Python, web apps, and learning how to finish a project instead of just starting one.
+![Profile views](https://komarev.com/ghpvc/?username=samiahraf&label=Profile%20views&color=0e75b6&style=flat)
 
-My site is [samiahrafnirob.com](https://samiahrafnirob.com). I'm still learning, and I'm open to collaborating on student tools and small Python projects.
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=samiahraf&show_icons=true&theme=default)
+
+[![Website](https://img.shields.io/badge/Website-samiahrafnirob.com-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://samiahrafnirob.com)
+[![Facebook](https://img.shields.io/badge/Facebook-sami.nirob.official-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/sami.nirob.official/)
+[![Instagram](https://img.shields.io/badge/Instagram-samiahrafnirob-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/samiahrafnirob)
+[![Email](https://img.shields.io/badge/Email-samiahrafnirobofficial%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:samiahrafnirobofficial@gmail.com)
+
+---
+
+## 👤 About
+
+I'm Sami Ahraf Nirob, a 17-year-old school student from Bangladesh. I specialise in Python and build web apps with TypeScript and Next.js. Outside code, I create content, host a podcast, and previously ran [FriendBuy BD](https://www.facebook.com/friendbuybd). I'm preparing for the Biology Olympiad, and after HSC I want to study Engineering in Italy.
+
+- 📍 Bangladesh
+- 🎙️ Podcast: [sites.libsyn.com/624080](https://sites.libsyn.com/624080)
+- 🎬 IMDb: [nm17100837](https://www.imdb.com/name/nm17100837)
+- 📧 samiahrafnirobofficial@gmail.com
+
+## 💻 Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+## 🚀 Projects
+
+- **[Study Dost AI](https://github.com/samiahraf/study-dost-ai)** — a study buddy that explains STEM concepts in three different ways. Live at [samiahrafnirob.com/study-dost](https://samiahrafnirob.com/study-dost/).
+- **[Birthday Wish Web](https://github.com/samiahraf/birthday-wish-web)** — a small birthday wish website.
+- **[Glitch Game Web](https://github.com/samiahraf/glitch-game-web)** — a glitch-style web game.
+
+## 🤝 Work With Me
+
+Open to collaborating on student tools and learning projects. Reach me through [my website](https://samiahrafnirob.com), [Facebook](https://www.facebook.com/sami.nirob.official/), or samiahrafnirobofficial@gmail.com.
+
+---
+
+Built with curiosity. Always learning.
