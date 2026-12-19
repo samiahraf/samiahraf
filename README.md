@@ -17,7 +17,7 @@
 
 ## 👤 About
 
-I'm Sami Ahraf Nirob, a 17-year-old school student from Bangladesh. I specialise in Python and build web apps with TypeScript and Next.js. Outside code, I create content, host a podcast, and previously ran [FriendBuy BD](https://www.facebook.com/friendbuybd).
+I'm Sami Ahraf Nirob, a 17-year-old school student from Bangladesh. I specialise in Python and build web apps with TypeScript and Next.js, mostly study tools for Bangladeshi students. Outside code, I create content, host a podcast, and previously ran [FriendBuy BD](https://www.facebook.com/friendbuybd).
 
 - 📍 Bangladesh
 - 🎙️ Podcast: [sites.libsyn.com/624080](https://sites.libsyn.com/624080)
@@ -34,7 +34,8 @@ I'm Sami Ahraf Nirob, a 17-year-old school student from Bangladesh. I specialise
 
 ## 🚀 Projects
 
-- **[Study Dost AI](https://github.com/samiahraf/study-dost-ai)** — a study buddy that explains STEM concepts in three different ways. Live at [samiahrafnirob.com/study-dost](https://samiahrafnirob.com/study-dost/).
+- **[Study Dost AI](https://github.com/samiahraf/study-dost-ai)** — explains a STEM concept three ways: step by step, with a real-world analogy, and with a visual cue. Live at [samiahrafnirob.com/study-dost/](https://samiahrafnirob.com/study-dost/).
+- **[BdBO Statement Drill](https://github.com/samiahraf/bdbo-statement-drill)** — Bangladesh Biology Olympiad practice in the real format: a stem with four True/False statements, 5/3/1/0 scoring, no negative marking. Live at [samiahrafnirob.com/bdbo/](https://samiahrafnirob.com/bdbo/).
 - **[Birthday Wish Web](https://github.com/samiahraf/birthday-wish-web)** — a small birthday wish website.
 - **[Glitch Game Web](https://github.com/samiahraf/glitch-game-web)** — a glitch-style web game.
 
