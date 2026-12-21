@@ -36,6 +36,7 @@ I'm Sami Ahraf Nirob, a 17-year-old school student from Bangladesh. I specialise
 
 - **[Study Dost AI](https://github.com/samiahraf/study-dost-ai)** — explains a STEM concept three ways: step by step, with a real-world analogy, and with a visual cue. Live at [samiahrafnirob.com/study-dost/](https://samiahrafnirob.com/study-dost/).
 - **[BdBO Statement Drill](https://github.com/samiahraf/bdbo-statement-drill)** — Bangladesh Biology Olympiad practice in the real format: a stem with four True/False statements, 5/3/1/0 scoring, no negative marking. Live at [samiahrafnirob.com/bdbo/](https://samiahrafnirob.com/bdbo/).
+- **[Half Fare BD](https://github.com/samiahraf/half-fare-bd)** — open it on the bus and it says whether student half fare applies right now, the exact amount to hand over, and a large Bangla card to show the helper. Nothing to type, works offline after the first load.
 - **[Birthday Wish Web](https://github.com/samiahraf/birthday-wish-web)** — a small birthday wish website.
 - **[Glitch Game Web](https://github.com/samiahraf/glitch-game-web)** — a glitch-style web game.
 
