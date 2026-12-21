@@ -1,8 +1,8 @@
-# Hi, I'm Sami Ahraf Nirob 👋
+# Sami Ahraf Nirob
 
 **Student · Programmer · Content Creator · Entrepreneur**
 
-17 years old, a student from Bangladesh. I build tools that help me study, create content, and run small businesses on the side.
+I build practical software for real problems — backend tools, APIs, and web apps that Bangladeshi students actually use.
 
 ![Profile views](https://komarev.com/ghpvc/?username=samiahraf&label=Profile%20views&color=0e75b6&style=flat)
 
@@ -15,35 +15,66 @@
 
 ---
 
-## 👤 About
+## About
 
-I'm Sami Ahraf Nirob, a 17-year-old school student from Bangladesh. I specialise in Python and build web apps with TypeScript and Next.js, mostly study tools for Bangladeshi students. Outside code, I create content, host a podcast, and previously ran [FriendBuy BD](https://www.facebook.com/friendbuybd).
+I'm a 17-year-old student and programmer from Bangladesh. My main work is building tools end to end — data collection and verification pipelines, REST APIs, and the dashboards that sit on top of them — alongside study tools designed around how Bangladeshi students actually learn.
 
-- 📍 Bangladesh
-- 🎙️ Podcast: [sites.libsyn.com/624080](https://sites.libsyn.com/624080)
-- 🎬 IMDb: [nm17100837](https://www.imdb.com/name/nm17100837)
-- 📧 samiahrafnirobofficial@gmail.com
+Outside code, I create content, host a podcast, and previously ran [FriendBuy BD](https://www.facebook.com/friendbuybd).
 
-## 💻 Tech Stack
+- **Based in:** Bangladesh
+- **Focus:** Python backends, APIs, data pipelines, and student-focused web apps
+- **Podcast:** [sites.libsyn.com/624080](https://sites.libsyn.com/624080)
+- **IMDb:** [nm17100837](https://www.imdb.com/name/nm17100837)
+- **Contact:** samiahrafnirobofficial@gmail.com
+
+## Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-## 🚀 Projects
+## Projects
 
-- **[Proxy Server](https://github.com/samiahraf/proxy-server)** — my main project: a free proxy collector, health-checker and API server. It scrapes 500+ public sources, verifies proxies with real HTTP checks, and serves live results through a REST API and dashboard. Live demo at [samiahrafnirob.com/proxy-server/](https://samiahrafnirob.com/proxy-server/).
-- **[Study Dost AI](https://github.com/samiahraf/study-dost-ai)** — explains a STEM concept three ways: step by step, with a real-world analogy, and with a visual cue. Live at [samiahrafnirob.com/study-dost/](https://samiahrafnirob.com/study-dost/).
-- **[BdBO Statement Drill](https://github.com/samiahraf/bdbo-statement-drill)** — Bangladesh Biology Olympiad practice in the real format: a stem with four True/False statements, 5/3/1/0 scoring, no negative marking. Live at [samiahrafnirob.com/bdbo/](https://samiahrafnirob.com/bdbo/).
-- **[Half Fare BD](https://github.com/samiahraf/half-fare-bd)** — open it on the bus and it says whether student half fare applies right now, the exact amount to hand over, and a large Bangla card to show the helper. Nothing to type, works offline after the first load.
-- **[Birthday Wish Web](https://github.com/samiahraf/birthday-wish-web)** — a small birthday wish website.
-- **[Glitch Game Web](https://github.com/samiahraf/glitch-game-web)** — a glitch-style web game.
+### [Proxy Server](https://github.com/samiahraf/proxy-server) — main project
 
-## 🤝 Work With Me
+A free proxy collector, health-checker, and API server, written in pure Python with zero pip dependencies. It scrapes 500+ public proxy sources, deduplicates the pool, verifies proxies in two stages (TCP connect, then a real HTTP request through the proxy), and serves the live results through a REST API and a React dashboard.
 
-Open to collaborating on student tools and learning projects. Reach me through [my website](https://samiahrafnirob.com), [Facebook](https://www.facebook.com/sami.nirob.official/), or samiahrafnirobofficial@gmail.com.
+**Stack:** Python · SQLite · REST API · React · TypeScript
+**Live demo:** [samiahrafnirob.com/proxy-server/](https://samiahrafnirob.com/proxy-server/)
+
+### [Study Dost AI](https://github.com/samiahraf/study-dost-ai)
+
+A study buddy that explains a STEM concept three ways — step by step, with a real-world analogy, and with a visual cue — then generates practice problems.
+
+**Stack:** Python · JavaScript
+**Live:** [samiahrafnirob.com/study-dost/](https://samiahrafnirob.com/study-dost/)
+
+### [BdBO Statement Drill](https://github.com/samiahraf/bdbo-statement-drill)
+
+Bangladesh Biology Olympiad practice in the real format: a stem with four True/False statements, exact 5/3/1/0 scoring, and no negative marking. Chapter drill and timed mock, with statement-level review.
+
+**Stack:** JavaScript · HTML · CSS
+**Live:** [samiahrafnirob.com/bdbo/](https://samiahrafnirob.com/bdbo/)
+
+### [Half Fare BD](https://github.com/samiahraf/half-fare-bd)
+
+A student half-fare card for Dhaka city buses. Open it on the bus and it says whether half fare applies right now, the exact amount to hand over, and shows a large Bangla card for the helper — with real route fare lookup from BRTA data.
+
+**Stack:** React · TypeScript
+**Live:** [samiahrafnirob.com/half-fare/](https://samiahrafnirob.com/half-fare/)
+
+### Smaller builds
+
+- **[Birthday Wish Web](https://github.com/samiahraf/birthday-wish-web)** — an animated birthday card in a single HTML file, with keyboard access and reduced-motion support. [Live](https://samiahrafnirob.com/birthdaywish/)
+- **[Glitch Game Web](https://github.com/samiahraf/glitch-game-web)** — a pixel platformer you can only finish by using the glitches on purpose. Vanilla JavaScript and Canvas, no build step.
+
+## Work With Me
+
+Open to collaborating on student tools, APIs, and learning projects. Reach me through [my website](https://samiahrafnirob.com), [Facebook](https://www.facebook.com/sami.nirob.official/), or samiahrafnirobofficial@gmail.com.
 
 ---
 
