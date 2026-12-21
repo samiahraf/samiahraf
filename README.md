@@ -39,38 +39,12 @@ Outside code, I create content, host a podcast, and previously ran [FriendBuy BD
 
 ## Projects
 
-### [Proxy Server](https://github.com/samiahraf/proxy-server) — main project
-
-A free proxy collector, health-checker, and API server, written in pure Python with zero pip dependencies. It scrapes 500+ public proxy sources, deduplicates the pool, verifies proxies in two stages (TCP connect, then a real HTTP request through the proxy), and serves the live results through a REST API and a React dashboard.
-
-**Stack:** Python · SQLite · REST API · React · TypeScript
-**Live demo:** [samiahrafnirob.com/proxy-server/](https://samiahrafnirob.com/proxy-server/)
-
-### [Study Dost AI](https://github.com/samiahraf/study-dost-ai)
-
-A study buddy that explains a STEM concept three ways — step by step, with a real-world analogy, and with a visual cue — then generates practice problems.
-
-**Stack:** Python · JavaScript
-**Live:** [samiahrafnirob.com/study-dost/](https://samiahrafnirob.com/study-dost/)
-
-### [BdBO Statement Drill](https://github.com/samiahraf/bdbo-statement-drill)
-
-Bangladesh Biology Olympiad practice in the real format: a stem with four True/False statements, exact 5/3/1/0 scoring, and no negative marking. Chapter drill and timed mock, with statement-level review.
-
-**Stack:** JavaScript · HTML · CSS
-**Live:** [samiahrafnirob.com/bdbo/](https://samiahrafnirob.com/bdbo/)
-
-### [Half Fare BD](https://github.com/samiahraf/half-fare-bd)
-
-A student half-fare card for Dhaka city buses. Open it on the bus and it says whether half fare applies right now, the exact amount to hand over, and shows a large Bangla card for the helper — with real route fare lookup from BRTA data.
-
-**Stack:** React · TypeScript
-**Live:** [samiahrafnirob.com/half-fare/](https://samiahrafnirob.com/half-fare/)
-
-### Smaller builds
-
-- **[Birthday Wish Web](https://github.com/samiahraf/birthday-wish-web)** — an animated birthday card in a single HTML file, with keyboard access and reduced-motion support. [Live](https://samiahrafnirob.com/birthdaywish/)
-- **[Glitch Game Web](https://github.com/samiahraf/glitch-game-web)** — a pixel platformer you can only finish by using the glitches on purpose. Vanilla JavaScript and Canvas, no build step.
+- **[Proxy Server](https://github.com/samiahraf/proxy-server)** — free proxy collector, health-checker and API server. 500+ sources, real HTTP verification, REST API + dashboard. `Python · SQLite · React` · [Live demo](https://samiahrafnirob.com/proxy-server/)
+- **[Study Dost AI](https://github.com/samiahraf/study-dost-ai)** — explains STEM concepts three ways, with practice problems. `Python · JavaScript` · [Live](https://samiahrafnirob.com/study-dost/)
+- **[BdBO Statement Drill](https://github.com/samiahraf/bdbo-statement-drill)** — Biology Olympiad practice in the real True/False format, 5/3/1/0 scoring. `JavaScript` · [Live](https://samiahrafnirob.com/bdbo/)
+- **[Half Fare BD](https://github.com/samiahraf/half-fare-bd)** — student half-fare card for Dhaka buses, with BRTA route fare lookup. `React · TypeScript` · [Live](https://samiahrafnirob.com/half-fare/)
+- **[Birthday Wish Web](https://github.com/samiahraf/birthday-wish-web)** — animated birthday card in one HTML file. · [Live](https://samiahrafnirob.com/birthdaywish/)
+- **[Glitch Game Web](https://github.com/samiahraf/glitch-game-web)** — pixel platformer finished by using glitches on purpose. `Vanilla JS · Canvas`
 
 ## Work With Me
 
