@@ -6,9 +6,7 @@ I build practical software for real problems — backend tools, APIs, and web ap
 
 ![Profile views](https://komarev.com/ghpvc/?username=samiahraf&label=Profile%20views&color=0e75b6&style=flat)
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=samiahraf&show_icons=true&theme=default&hide=contribs)
-
-![Total Forks](https://img.shields.io/badge/Total%20Forks-139-2f80ed?style=flat-square&logo=github)
+![GitHub stats](./stats.svg)
 
 [![Website](https://img.shields.io/badge/Website-samiahrafnirob.com-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://samiahrafnirob.com)
 [![Facebook](https://img.shields.io/badge/Facebook-sami.nirob.official-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/sami.nirob.official/)
