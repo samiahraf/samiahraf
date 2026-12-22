@@ -2,8 +2,8 @@
 <style>.header{font:600 18px 'Segoe UI',Ubuntu,Sans-Serif;fill:#2f80ed}.stat{font:600 14px 'Segoe UI',Ubuntu,Sans-Serif;fill:#434d58}.bold{font-weight:700}.rank{font:800 24px 'Segoe UI',Ubuntu,Sans-Serif;fill:#434d58}</style>
 <rect x="0.5" y="0.5" width="466" height="194" rx="4.5" fill="#fffefe" stroke="#e4e2e2"/>
 <text x="25" y="35" class="header">Sami Ahraf Nirob's GitHub Stats</text>
-<text x="25" y="70" class="stat">Total Stars Earned:</text><text x="290" y="70" class="stat bold">581</text><text x="25" y="95" class="stat">Total Commits (last year):</text><text x="290" y="95" class="stat bold">108</text><text x="25" y="120" class="stat">Total PRs:</text><text x="290" y="120" class="stat bold">21</text><text x="25" y="145" class="stat">Total Issues:</text><text x="290" y="145" class="stat bold">20</text><text x="25" y="170" class="stat">Total Forks:</text><text x="290" y="170" class="stat bold">139</text>
+<text x="25" y="70" class="stat">Total Stars Earned:</text><text x="290" y="70" class="stat bold">581</text><text x="25" y="95" class="stat">Total Commits (last year):</text><text x="290" y="95" class="stat bold">113</text><text x="25" y="120" class="stat">Total PRs:</text><text x="290" y="120" class="stat bold">22</text><text x="25" y="145" class="stat">Total Issues:</text><text x="290" y="145" class="stat bold">20</text><text x="25" y="170" class="stat">Total Forks:</text><text x="290" y="170" class="stat bold">139</text>
 <circle cx="395" cy="105" r="40" stroke="#2f80ed" stroke-opacity="0.2" stroke-width="6" fill="none"/>
-<circle cx="395" cy="105" r="40" stroke="#2f80ed" stroke-width="6" fill="none" stroke-linecap="round" stroke-dasharray="144.4 251.3" transform="rotate(-90 395 105)"/>
+<circle cx="395" cy="105" r="40" stroke="#2f80ed" stroke-width="6" fill="none" stroke-linecap="round" stroke-dasharray="145.6 251.3" transform="rotate(-90 395 105)"/>
 <text x="395" y="114" text-anchor="middle" class="rank">B+</text>
 </svg>
