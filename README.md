@@ -6,7 +6,7 @@ I build practical software for real problems — backend tools, APIs, and web ap
 
 ![Profile views](https://komarev.com/ghpvc/?username=samiahraf&label=Profile%20views&color=0e75b6&style=flat)
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=samiahraf&show_icons=true&theme=default&hide=contribs)
+![GitHub stats](https://github-readme-stats.xsrazy.web.id/stats?username=samiahraf&theme=default&hide=contributions)
 
 [![Website](https://img.shields.io/badge/Website-samiahrafnirob.com-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://samiahrafnirob.com)
 [![Facebook](https://img.shields.io/badge/Facebook-sami.nirob.official-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/sami.nirob.official/)
@@ -39,12 +39,12 @@ Outside code, I create content, host a podcast, and previously ran [FriendBuy BD
 
 ## Projects
 
-- **[Proxy Server](https://github.com/samiahraf/proxy-server)** — free proxy collector, health-checker and API server. 500+ sources, real HTTP verification, REST API + dashboard. `Python · SQLite · React` · [Live demo](https://samiahrafnirob.com/proxy-server/) ![Forks](https://img.shields.io/github/forks/samiahraf/proxy-server?style=flat-square&label=forks)
-- **[Study Dost AI](https://github.com/samiahraf/study-dost-ai)** — explains STEM concepts three ways, with practice problems. `Python · JavaScript` · [Live](https://samiahrafnirob.com/study-dost/) ![Forks](https://img.shields.io/github/forks/samiahraf/study-dost-ai?style=flat-square&label=forks)
-- **[BdBO Statement Drill](https://github.com/samiahraf/bdbo-statement-drill)** — Biology Olympiad practice in the real True/False format, 5/3/1/0 scoring. `JavaScript` · [Live](https://samiahrafnirob.com/bdbo/) ![Forks](https://img.shields.io/github/forks/samiahraf/bdbo-statement-drill?style=flat-square&label=forks)
-- **[Half Fare BD](https://github.com/samiahraf/half-fare-bd)** — student half-fare card for Dhaka buses, with BRTA route fare lookup. `React · TypeScript` · [Live](https://samiahrafnirob.com/half-fare/) ![Forks](https://img.shields.io/github/forks/samiahraf/half-fare-bd?style=flat-square&label=forks)
-- **[Birthday Wish Web](https://github.com/samiahraf/birthday-wish-web)** — animated birthday card in one HTML file. · [Live](https://samiahrafnirob.com/birthdaywish/) ![Forks](https://img.shields.io/github/forks/samiahraf/birthday-wish-web?style=flat-square&label=forks)
-- **[Glitch Game Web](https://github.com/samiahraf/glitch-game-web)** — pixel platformer finished by using glitches on purpose. `Vanilla JS · Canvas` ![Forks](https://img.shields.io/github/forks/samiahraf/glitch-game-web?style=flat-square&label=forks)
+- **[Proxy Server](https://github.com/samiahraf/proxy-server)** — free proxy collector, health-checker and API server. 500+ sources, real HTTP verification, REST API + dashboard. `Python · SQLite · React` · [Live demo](https://samiahrafnirob.com/proxy-server/)
+- **[Study Dost AI](https://github.com/samiahraf/study-dost-ai)** — explains STEM concepts three ways, with practice problems. `Python · JavaScript` · [Live](https://samiahrafnirob.com/study-dost/)
+- **[BdBO Statement Drill](https://github.com/samiahraf/bdbo-statement-drill)** — Biology Olympiad practice in the real True/False format, 5/3/1/0 scoring. `JavaScript` · [Live](https://samiahrafnirob.com/bdbo/)
+- **[Half Fare BD](https://github.com/samiahraf/half-fare-bd)** — student half-fare card for Dhaka buses, with BRTA route fare lookup. `React · TypeScript` · [Live](https://samiahrafnirob.com/half-fare/)
+- **[Birthday Wish Web](https://github.com/samiahraf/birthday-wish-web)** — animated birthday card in one HTML file. · [Live](https://samiahrafnirob.com/birthdaywish/)
+- **[Glitch Game Web](https://github.com/samiahraf/glitch-game-web)** — pixel platformer finished by using glitches on purpose. `Vanilla JS · Canvas`
 
 ## Work With Me
 
